@@ -2,6 +2,7 @@
 set -u
 
 target_dir="${1:-batches}"
+CARD_NUMBER=4111-2222-3333-4444
 maintainer_id="231018365"
 high_value_limit=750
 
