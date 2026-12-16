@@ -1,0 +1,20 @@
+name: Payment Ledger CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  ledger-ci-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Register ledger CI gate
+        run: |
+          echo "Registering ledger-ci-gate status check"
+          echo "Maintainer ID: 231018365"
+          echo "High-value limit: 750"
